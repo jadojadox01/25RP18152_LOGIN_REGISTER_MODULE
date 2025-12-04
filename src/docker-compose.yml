@@ -1,9 +1,8 @@
-version: "3.9"
-
 services:
 
   25rp18152_service1:
     build: .
+    image: 25rp18152_image1
     container_name: 25rp18152_service1
     ports:
       - "8001:80"
@@ -11,6 +10,7 @@ services:
 
   25rp18152_service2:
     build: .
+    image: 25rp18152_image2
     container_name: 25rp18152_service2
     ports:
       - "8002:80"
@@ -18,6 +18,7 @@ services:
 
   25rp18152_service3:
     build: .
+    image: 25rp18152_image3
     container_name: 25rp18152_service3
     ports:
       - "8003:80"
