@@ -1,0 +1,24 @@
+version: "3.9"
+
+services:
+
+  25rp18152_service1:
+    build: .
+    container_name: 25rp18152_service1
+    ports:
+      - "8001:80"
+    restart: always
+
+  25rp18152_service2:
+    build: .
+    container_name: 25rp18152_service2
+    ports:
+      - "8002:80"
+    restart: always
+
+  25rp18152_service3:
+    build: .
+    container_name: 25rp18152_service3
+    ports:
+      - "8003:80"
+    restart: always
